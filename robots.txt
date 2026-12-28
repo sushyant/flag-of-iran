@@ -1,0 +1,4 @@
+# Sushyant John Watkinson, https://sushyant.com
+User-agent: *
+Allow: /
+Sitemap: https://sushyant.github.io/flag-of-iran/sitemap.xml
