@@ -1,5 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!-- Sushyant John Watkinson, https://sushyant.com -->
 <svg id="SVGRoot" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 264.57 191.8">
+<metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"><rdf:Description rdf:about="" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:photoshop="http://ns.adobe.com/photoshop/1.0/" xmlns:Iptc4xmpCore="http://iptc.org/std/Iptc4xmpCore/1.0/xmlns/" photoshop:Credit="Sushyant John Watkinson" photoshop:Source="https://sushyant.com"><dc:creator><rdf:Seq><rdf:li>Sushyant John Watkinson</rdf:li></rdf:Seq></dc:creator><dc:publisher><rdf:Bag><rdf:li>https://sushyant.com</rdf:li></rdf:Bag></dc:publisher><Iptc4xmpCore:CreatorContactInfo rdf:parseType="Resource"><Iptc4xmpCore:CiUrlWork>https://sushyant.com</Iptc4xmpCore:CiUrlWork></Iptc4xmpCore:CreatorContactInfo></rdf:Description></rdf:RDF></metadata>
+
+
+
   <path d="M33.69,89.04l-2.46,.71c.05,.97,.1,1.86,.14,2.64,.23,.04,.46,.08,.68,.12,2.19,.45,4.11,1.26,5.97,2.03,1.34,.56,2.73,1.14,4.2,1.58,2.29,.68,5.12,1.32,8.17,1.89,.03-.13,.05-.26,.09-.39,.39-1.62,1.21-3.63,2.18-5.7-.72-3.18-.57-5.22-.08-7.25-1.31,.35-2.65,.68-4.01,.84l-5.26,3.53h-9.63Z"/>
   <path d="M67.15,178.84c-.18-.04-.37-.08-.56-.12-1.64-.35-3.51-.74-4.67-.33-.61,.22-1.21,.43-1.8,.64h.31s0-.01,0-.02l2.37-.09h.01s0,.07,0,.11h4.45s0-.01,0-.02l.63-.02c-.25-.05-.5-.1-.74-.15Z"/>
   <path d="M27.21,45.61h-.01c2.71-8.17,13.09-31.53,36.13-36.71-19.3,8.15-29.2,21.85-34.25,37.32-3.42,10.46-4.57,21.74-4.8,32.56l4.96,1.23c-.02-9.82,.66-22.17,3.58-31.55,3.37-10.85,10.3-21.24,19.01-28.51,5.3-4.42,13.09-8.27,22.53-11.13,7.02-2.13,14.65-3.61,21.86-4.28-7.81-2.76-17-3.53-26.29-2.16-10.8,1.6-21.02,6-28.79,12.39-9.86,8.12-16.5,18.21-20.9,31.77-3.23,9.96-3.91,23.43-3.85,33.72l5.93-1.47c.21-10.96,1.35-22.44,4.91-33.18Z"/>
