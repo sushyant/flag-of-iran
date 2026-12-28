@@ -235,6 +235,10 @@ tr[hidden] { display: none; }
 .bands i:nth-child(1) { background: var(--green); } .bands i:nth-child(2) { background: #fff; } .bands i:nth-child(3) { background: var(--red); }
 .foot { font-size: .95rem; }
 .foot > .wrap { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 32px; align-items: center; padding-block: 36px 44px; }
+.foot .credit { display: grid; gap: 10px; justify-items: end; }
+.foot .marks { display: flex; gap: 8px; margin-inline-end: -10px; }
+.foot .marks a { display: grid; place-items: center; width: 44px; height: 44px; color: inherit; }
+.foot .marks a:hover { color: var(--leaf); }
 .foot a { font-weight: 700; text-underline-offset: .3em; text-decoration-thickness: 1px; }
 .lost { min-height: 100vh; display: grid; place-content: center; justify-items: center; gap: 20px; padding: 24px; text-align: center; }
 
@@ -258,6 +262,8 @@ tr[hidden] { display: none; }
   .claim > .wrap { grid-template-columns: minmax(0, 1fr); padding-block: 10px 60px; }
   .myths .wrap > div { grid-template-columns: minmax(0, 1fr); gap: 30px; }
   .foot > .wrap { grid-template-columns: minmax(0, 1fr); gap: 18px; }
+  .foot .credit { justify-items: start; }
+  .foot .marks { margin-inline: -10px 0; }
   .line-wrap { grid-template-columns: minmax(0, 1fr); }
   .rail { display: none; }
   .periods { gap: 0; }
